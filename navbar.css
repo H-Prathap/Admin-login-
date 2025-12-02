@@ -1,0 +1,52 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient( lightblue, lightgreen);
+  padding: 15px 30px;
+  font-family: Arial;
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    img {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 24px;
+      color: darkblue;
+      font-weight: bold;
+
+      &:hover {
+        color: blue;
+      }
+    }
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+
+    li {
+      a {
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+
+        &:hover {
+          color: darkblue;
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

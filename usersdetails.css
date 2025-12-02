@@ -1,0 +1,33 @@
+.details-page {
+  min-height: 100vh;
+  background: lightyellow ;
+  display: flex;
+  justify-content: center;
+  padding-top: 150px;
+  font-family: Arial;
+
+  .details-card {
+    background: white;
+    width: 380px;
+	height: 280px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px lightgray;
+    text-align: center;
+
+    h1 {
+      color: darkblue;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 16px;
+      margin: 6px 0;
+      color: black;
+    }
+
+    strong {
+      color: darkblue;
+    }
+  }
+}
